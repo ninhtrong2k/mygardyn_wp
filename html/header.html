@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Gardyn Header</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link rel="stylesheet" href="/wp-content/themes/hello-elementor-child/assets/css/main.css">
+
+  <style>
+    .top-bar {
+      background: #c9ef3b;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .deal-badge {
+      background: #f53a1f;
+      color: #fff;
+      padding: 6px 20px;
+      border-top-right-radius: 8px;
+      border-bottom-right-radius: 8px;
+      font-weight: bold;
+      white-space: nowrap;
+    }
+
+    /* ===== Main Navbar ===== */
+    .main-navbar {
+      background: #f4e8dc;
+      border-radius: 40px;
+      padding: 14px 24px;
+      margin-top: -6px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+    }
+
+    .navbar-brand img {
+      height: 34px;
+    }
+
+    .nav-link {
+      font-weight: 600;
+      color: #222 !important;
+    }
+
+    .btn-shop {
+      background: #f53a1f;
+      color: #fff;
+      border-radius: 40px;
+      padding: 10px 28px;
+      font-weight: bold;
+      border: none;
+    }
+
+    .btn-shop:hover {
+      background: #d92f18;
+    }
+
+    /* Dropdown mega style */
+    .dropdown-menu {
+      border: none;
+      border-radius: 20px;
+      padding: 30px;
+      width: 750px;
+      box-shadow: 0px 15px 40px rgba(0,0,0,0.15);
+    }
+
+    .dropdown-title {
+      font-weight: bold;
+      margin-bottom: 12px;
+      text-transform: uppercase;
+      font-size: 13px;
+      color: #777;
+    }
+
+    .promo-card {
+      background: #fef1e4;
+      border-radius: 14px;
+      padding: 15px;
+      text-align: center;
+    }
+
+    .promo-card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    @media (max-width: 992px) {
+      .dropdown-menu {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<!-- TOP DEAL BAR -->
+<div class="top-bar py-2">
+  <div class="container d-flex align-items-center justify-content-between">
+    <div class="deal-badge">🌟 OUR BEST DEAL EVER 🌟</div>
+    <div class="text-center flex-grow-1 fw-bold">Up to $400 off Gardyns with code <span class="text-danger">CYBER</span></div>
+  </div>
+</div>
+
+<!-- MAIN HEADER -->
+<div class="container my-3">
+  <nav class="navbar navbar-expand-lg main-navbar">
+    <div class="container-fluid p-0">
+      <!-- Logo -->
+      <a class="navbar-brand" href="#">
+        <img src="https://gardyn.com/cdn/shop/files/Gardyn_Logo_WhiteBackground_414x.png" alt="Gardyn">
+      </a>
+
+      <!-- Mobile Toggle -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Menu -->
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav mx-auto gap-lg-4">
+
+          <!-- Shop All Dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+              Shop All
+            </a>
+
+            <div class="dropdown-menu p-4">
+              <div class="row g-4">
+
+                <!-- Devices -->
+                <div class="col-md-4">
+                  <div class="dropdown-title">GARDYN DEVICES</div>
+                  <a href="#" class="dropdown-item">Gardyn Studio</a>
+                  <a href="#" class="dropdown-item">Gardyn Home</a>
+                  <a href="#" class="dropdown-item">Compare Gardyns</a>
+                  <a href="#" class="dropdown-item">Membership</a>
+                </div>
+
+                <!-- Accessories -->
+                <div class="col-md-4">
+                  <div class="dropdown-title">ACCESSORIES</div>
+                  <a href="#" class="dropdown-item">Shop All</a>
+                  <a href="#" class="dropdown-item">Nursery</a>
+                  <a href="#" class="dropdown-item">Harvest Kit</a>
+                  <a href="#" class="dropdown-item">Gift Cards</a>
+                </div>
+
+                <!-- Promo -->
+                <div class="col-md-4">
+                  <div class="promo-card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/2/29/PerfectStrawberry.jpg" alt="">
+                    <h6 class="mt-2 fw-bold">Strawberries</h6>
+                    <small class="text-success">Back in stock!</small>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#">Plants</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#">How It Works</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link dropdown-toggle" href="#">About</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link text-danger" href="#">Sale</a>
+          </li>
+        </ul>
+
+        <!-- CTA Button -->
+        <button class="btn btn-shop ms-lg-3">Shop</button>
+      </div>
+    </div>
+  </nav>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

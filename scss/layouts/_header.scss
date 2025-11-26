@@ -1,0 +1,19 @@
+@use "../tools/functions" as *;
+.nav-top-promo {
+    font-family: var(--font-hnt-primary);
+
+    .left {
+        background-color: var(--color-hnt-organ);
+        color: #fff;
+        font-size: rem(16);
+                line-height: rem(20);
+        font-weight: 700;
+    }
+    .right {
+        font-size: rem(16);
+        font-size: rem(16);
+        line-height: rem(20);
+        color: #183127;
+            background-color: #C1ED40;
+    }
+}
